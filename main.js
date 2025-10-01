@@ -29,7 +29,7 @@ const basisdata = getFirestore(aplikasi)
 
 // Fungsi untuk mendapatkan daftar barang
 export async function ambilDaftarBarang() {
-  const refDokumen = collection(basisdata, "pts-umkm");
+  const refDokumen = collection(basisdata, "warung_saya");
   const kueri = query(refDokumen, orderBy("nama"));
   const cuplikanKueri = await getDocs(kueri);
   
